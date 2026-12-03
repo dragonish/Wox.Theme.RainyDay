@@ -1,0 +1,194 @@
+{
+  "ThemeId": "744b34b1-d922-4fef-b473-f831f2c1fe43",
+  "ThemeName": "i18n:theme_name",
+  "Description": "i18n:theme_description",
+  "ThemeAuthor": "dragonish",
+  "Version": "1.0.0",
+  "MinWoxVersion": "2.4.5",
+  "SchemaVersion": 2,
+  "BaseBackgroundColor": "#16222E",
+  "BaseTextColor": "#E8EEF7",
+  "BaseAccentColor": "#FFC85E",
+  "AppBackgroundColor": "transparent",
+  "AppBorderWidth": 0,
+  "AppBorderRadius": 0,
+  "AppPaddingTop": 0,
+  "AppPaddingRight": 0,
+  "AppPaddingBottom": 0,
+  "AppPaddingLeft": 0,
+  "QueryBoxBackgroundColor": "#16222E",
+  "QueryBoxFontColor": "#E8EEF7",
+  "QueryBoxCursorColor": "#FFC85E",
+  "QueryBoxBorderRadius": 8,
+  "QueryBoxTextSelectionBackgroundColor": "#FFC85E",
+  "QueryBoxTextSelectionColor": "#201A00",
+  "ResultItemTitleColor": "#E8EEF7",
+  "ResultItemSubTitleColor": "#9DB4C8",
+  "ResultItemTailTextColor": "#8FBEDD",
+  "ResultItemBorderRadius": 8,
+  "ResultItemPaddingLeft": 13,
+  "ResultItemPaddingRight": 12,
+  "ResultItemHoverBackgroundColor": "#1F3245",
+  "ResultItemActiveBackgroundColor": "transparent",
+  "ResultItemActiveTitleColor": "#201A00",
+  "ResultItemActiveSubTitleColor": "#3A2A00",
+  "ResultItemActiveTailTextColor": "#201A00",
+  "ResultItemActiveIndicatorColor": "#8FBEDD",
+  "ResultItemActiveIndicatorWidth": 6,
+  "ResultItemActiveIndicatorInsetLeft": 4,
+  "ResultItemActiveIndicatorInsetTop": 14,
+  "ResultItemActiveIndicatorInsetBottom": 14,
+  "ResultItemActiveIndicatorBorderRadius": 3,
+  "ResultContainerPaddingTop": 8,
+  "ResultContainerPaddingBottom": 8,
+  "ToolbarBackgroundColor": "#16222E",
+  "ToolbarBorderColor": "#33465C",
+  "ToolbarFontColor": "#E8EEF7",
+  "ToolbarPrimaryFontColor": "#E8EEF7",
+  "ToolbarHotkeyBackgroundColor": "#16222E",
+  "ToolbarHotkeyBorderColor": "#33465C",
+  "ToolbarHotkeyFontColor": "#8FBEDD",
+  "ToolbarPrimaryHotkeyBackgroundColor": "#FFC85E",
+  "ToolbarPrimaryHotkeyBorderColor": "#FFC85E",
+  "ToolbarPrimaryHotkeyFontColor": "#201A00",
+  "PreviewBackgroundColor": "#16222E",
+  "PreviewBorderColor": "#33465C",
+  "PreviewBorderRadius": 8,
+  "PreviewSplitLineColor": "#33465C",
+  "PreviewPropertyTitleColor": "#8FBEDD",
+  "PreviewTagBackgroundColor": "#FFC85E",
+  "PreviewTagBorderColor": "#FFC85E",
+  "PreviewTagBorderRadius": 4,
+  "PreviewTagFontColor": "#201A00",
+  "ActionContainerBackgroundColor": "transparent",
+  "ActionContainerBorderWidth": 0,
+  "ActionContainerBorderRadius": 8,
+  "ActionContainerDividerColor": "#33465C",
+  "ActionContainerHeaderFontColor": "#FFC85E",
+  "ActionContainerPaddingBottom": 8,
+  "ActionQueryBoxBackgroundColor": "#16222E",
+  "ActionQueryBoxBorderRadius": 8,
+  "ActionItemFontColor": "#E8EEF7",
+  "ActionItemBorderRadius": 8,
+  "ActionItemHotkeyBackgroundColor": "#16222E",
+  "ActionItemHotkeyBorderColor": "#33465C",
+  "ActionItemHotkeyFontColor": "#8FBEDD",
+  "ActionItemActiveBackgroundColor": "#FFC85E",
+  "ActionItemActiveFontColor": "#201A00",
+  "ActionItemActiveHotkeyBackgroundColor": "#201A00",
+  "ActionItemActiveHotkeyBorderColor": "#FFC85E",
+  "ActionItemActiveHotkeyFontColor": "#FFC85E",
+  "RefinementButtonBackgroundColor": "#16222E",
+  "RefinementButtonBorderColor": "#33465C",
+  "RefinementButtonFontColor": "#E8EEF7",
+  "RefinementButtonIconColor": "#8FBEDD",
+  "RefinementButtonHoverBackgroundColor": "#1F3245",
+  "RefinementButtonActiveBackgroundColor": "#FFC85E",
+  "RefinementButtonActiveBorderColor": "#FFC85E",
+  "RefinementButtonActiveFontColor": "#201A00",
+  "RefinementButtonActiveIconColor": "#201A00",
+  "RefinementButtonActiveHoverBackgroundColor": "#FFE1A3",
+  "GlanceFontColor": "#8FBEDD",
+  "GlanceIconColor": "#8FBEDD",
+  "AttentionFontColor": "#FF9EBB",
+  "AttentionIconColor": "#FF9EBB",
+  "OverlayBackgroundColor": "#16222E",
+  "OverlayFontColor": "#E8EEF7",
+  "SuccessColor": "#8FE3B0",
+  "WarningColor": "#FF9EBB",
+  "WarningTextColor": "#FF9EBB",
+  "ScrollbarThumbColor": "#33465C",
+  "ScrollbarThumbHoverColor": "#8FBEDD",
+  "ScrollbarThumbActiveColor": "#FFC85E",
+  "ScrollbarBorderRadius": 4,
+  "Surfaces": {
+    "App": {
+      "ContentInsets": {
+        "Top": 56,
+        "Right": 26,
+        "Bottom": 20,
+        "Left": 28
+      },
+      "Frame": {
+        "Source": "assets/launcher-frame.png",
+        "Mode": "nineSlice",
+        "Slice": {
+          "Top": 160,
+          "Right": 160,
+          "Bottom": 160,
+          "Left": 160
+        },
+        "Insets": {
+          "Top": 56,
+          "Right": 56,
+          "Bottom": 56,
+          "Left": 56
+        }
+      }
+    },
+    "QueryBox": {
+      "Frame": {
+        "Source": "assets/query-frame.png",
+        "Mode": "nineSlice",
+        "Slice": {
+          "Top": 16,
+          "Right": 16,
+          "Bottom": 16,
+          "Left": 16
+        },
+        "Insets": {
+          "Top": 8,
+          "Right": 8,
+          "Bottom": 8,
+          "Left": 8
+        }
+      }
+    },
+    "ResultItemActive": {
+      "Frame": {
+        "Source": "assets/selected-frame.png",
+        "Mode": "nineSlice",
+        "Slice": {
+          "Top": 16,
+          "Right": 16,
+          "Bottom": 16,
+          "Left": 16
+        },
+        "Insets": {
+          "Top": 8,
+          "Right": 8,
+          "Bottom": 8,
+          "Left": 8
+        }
+      }
+    },
+    "ActionContainer": {
+      "Frame": {
+        "Source": "assets/action-frame.png",
+        "Mode": "nineSlice",
+        "Slice": {
+          "Top": 80,
+          "Right": 80,
+          "Bottom": 80,
+          "Left": 80
+        },
+        "Insets": {
+          "Top": 28,
+          "Right": 28,
+          "Bottom": 28,
+          "Left": 28
+        }
+      }
+    }
+  },
+  "I18n": {
+    "en_US": {
+      "theme_name": "Rainy Day",
+      "theme_description": "Overcast sky, a raindrop tab at the top left, rain streaks and puddle ripples, with a yellow umbrella as the selected row and a rainy window as the action menu."
+    },
+    "zh_CN": {
+      "theme_name": "小雨天气",
+      "theme_description": "阴雨天空，左上角一颗雨滴状的凸出边框，雨丝与水洼涟漪，选中行是一把暖黄的伞，操作菜单是一扇沾着雨滴的窗。"
+    }
+  }
+}
