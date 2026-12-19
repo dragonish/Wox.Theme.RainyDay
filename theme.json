@@ -26,20 +26,24 @@
   "ResultItemSubTitleColor": "#9DB4C8",
   "ResultItemTailTextColor": "#8FBEDD",
   "ResultItemBorderRadius": 8,
-  "ResultItemPaddingLeft": 13,
-  "ResultItemPaddingRight": 12,
+  "ResultItemPaddingLeft": 10,
+  "ResultItemPaddingTop": 0,
+  "ResultItemPaddingRight": 9,
+  "ResultItemPaddingBottom": 0,
   "ResultItemHoverBackgroundColor": "#1F3245",
-  "ResultItemActiveBackgroundColor": "transparent",
+  "ResultItemActiveBackgroundColor": "#FFC85E",
   "ResultItemActiveTitleColor": "#201A00",
   "ResultItemActiveSubTitleColor": "#3A2A00",
   "ResultItemActiveTailTextColor": "#201A00",
   "ResultItemActiveIndicatorColor": "#8FBEDD",
   "ResultItemActiveIndicatorWidth": 6,
   "ResultItemActiveIndicatorInsetLeft": 4,
-  "ResultItemActiveIndicatorInsetTop": 14,
-  "ResultItemActiveIndicatorInsetBottom": 14,
+  "ResultItemActiveIndicatorInsetTop": 11,
+  "ResultItemActiveIndicatorInsetBottom": 11,
   "ResultItemActiveIndicatorBorderRadius": 3,
+  "ResultContainerPaddingLeft": 3,
   "ResultContainerPaddingTop": 8,
+  "ResultContainerPaddingRight": 3,
   "ResultContainerPaddingBottom": 8,
   "ToolbarBackgroundColor": "#16222E",
   "ToolbarBorderColor": "#33465C",
@@ -61,6 +65,8 @@
   "PreviewTagBorderRadius": 4,
   "PreviewTagFontColor": "#201A00",
   "ActionContainerBackgroundColor": "transparent",
+  "WidgetBackgroundColor": "transparent",
+  "WidgetBorderColor": "#33465C66",
   "ActionContainerBorderWidth": 0,
   "ActionContainerBorderRadius": 8,
   "ActionContainerDividerColor": "#33465C",
@@ -129,24 +135,6 @@
     "QueryBox": {
       "Frame": {
         "Source": "assets/query-frame.png",
-        "Mode": "nineSlice",
-        "Slice": {
-          "Top": 16,
-          "Right": 16,
-          "Bottom": 16,
-          "Left": 16
-        },
-        "Insets": {
-          "Top": 8,
-          "Right": 8,
-          "Bottom": 8,
-          "Left": 8
-        }
-      }
-    },
-    "ResultItemActive": {
-      "Frame": {
-        "Source": "assets/selected-frame.png",
         "Mode": "nineSlice",
         "Slice": {
           "Top": 16,
